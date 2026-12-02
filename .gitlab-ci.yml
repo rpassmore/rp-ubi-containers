@@ -11,7 +11,7 @@
   image:
     # For latest releases see https://github.com/GoogleContainerTools/kaniko/releases
     # Only debug/*-debug versions of the Kaniko image are known to work within Gitlab CI
-    name: gcr.io/kaniko-project/executor:debug
+    name: ghcr.io/osscontainertools/kaniko:debug
     entrypoint: [""]
   script:
     # if the user provide IMAGE_TAG then use it, else build the image tag using the default logic.
